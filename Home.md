@@ -1,0 +1,37 @@
+## What is DebOps for WordPress?
+
+Creating and managing a WordPress server isn't a simple task. "DebOps for WordPress" is a tool that handles all these tasks for you. It'll transform an unconfigured server into a fast and secure WordPress server. No sysadmin knowledge required.
+
+## What problem does it solve?
+
+As a WordPress professional, you know how important hosting is. It's a critical part of your client's experience with your service. They'll call you if their site is slow, down or even hacked. They'll question the quality of your work because of it.
+
+But it's more often than not a result of their decision. Clients skimp on hosting all the time. It's one of the aspects of a project that your client tends to neglect the most. They have a hard time seeing the value in it and don't want to spend the right amount of money on it.
+
+This ends up reflecting back on you and your service. 
+
+You're not a hosting company either. There's a lot going under the hood of a server. You need to take care of security, updates, performance, etc. These are all part of the job of managing a server.
+
+"DebOps for WordPress" takes care of all that heavy lifting for you. It lets you have a fast and secure server without having to pay an arm and a leg. It removes the pricing argument that your client uses to justify cheap hosting.
+
+## What does it do for you?
+
+"DebOps for WordPress" takes an unconfigured server and turns it into a fast and secure WordPress server. It takes care of all server configuration and maintenance tasks. It'll handle the setup of:
+
+ * Automatic updates
+ * MySQL backups
+ * Fail2ban
+ * Firewall
+ * And a lot more
+
+On top of all that, you'll also have a working WordPress installation using:
+
+* Nginx
+* MariaDB (MySQL replacement)
+* HHVM
+* PHP-FPM (automatic fallback)
+* Redis
+* WP-CLI
+* Varnish (optimized for WordPress)
+
+Don't know what these words mean? That's ok! All you need to know is that it's everything you'd expect from a top tier host (minus the dashboard).
