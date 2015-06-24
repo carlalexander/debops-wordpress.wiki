@@ -1,0 +1,58 @@
+In order to use "DebOps for WordPress", you'll need to install Ansible and [DebOps](http://debops.org) on your computer. You can only install these on MacOS X or Linux. *Windows isn't supported*
+
+To use "DebOps for WordPress" with Windows, you're going to need a virtual machine with Linux on it. You'll want to follow the installation steps on that machine instead of your Windows machine.
+
+## Install pip
+
+The easiest way to install Ansible and DebOps is with [pip](https://pip.pypa.io). If it isn't already installed, you can install it using one of the following command lines.
+
+On MacOS X:
+
+```bash
+sudo easy_install pip
+```
+
+On Debian and Ubuntu:
+
+```bash
+sudo apt-get install python-pip
+```
+
+On Fedora:
+
+```bash
+sudo yum install python-pip
+```
+
+## Install Ansible
+
+Due to an [Ansible bug](https://github.com/ansible/ansible/issues/10675), you will need to install a specific version of Ansible.
+
+```bash
+pip uninstall ansible
+pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible-1.9.0.1.tar.gz
+```
+
+## Install DebOps
+
+Installing DebOps is done through pip as well.
+
+```bash
+pip install debops
+```
+
+### A note about MacOS X
+
+For MacOS X users, you'll need to do another step due to another [Ansible bug](https://github.com/ansible/ansible/issues/8555). Replace `{username}` with your own username.
+
+```bash
+ln -s /Users/{username}/Library/Application\ Support/debops /usr/local/share/debops
+```
+
+You'll also need to set the `data-home` variable to `/usr/local/share/debops` in your `.debops.cfg`:
+
+```ini
+# .debops.cfg
+
+data-home: /usr/local/share/debops
+```
