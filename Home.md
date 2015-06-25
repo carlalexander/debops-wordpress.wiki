@@ -1,10 +1,10 @@
+![DebOps for WordPress](https://cldup.com/7ODJOzazxd-3000x3000.jpeg)
+
 ### Contents
 
  1. [What is DebOps for WordPress?](#what-is-debops-for-wordpress)
  2. [What problem does it solve?](#what-problem-does-it-solve)
  3. [What does it do for you?](#what-does-it-do-for-you)
-
-![DebOps for WordPress](https://cldup.com/7ODJOzazxd-3000x3000.jpeg)
 
 ## What is DebOps for WordPress?
 
