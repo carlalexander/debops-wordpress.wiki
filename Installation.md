@@ -58,7 +58,7 @@ For MacOS X users, you'll need to do another step due to another [Ansible bug](h
 $ ln -s /Users/{username}/Library/Application\ Support/debops /usr/local/share/debops
 ```
 
-You'll also need to set the `data-home` variable to `/usr/local/share/debops` in your `.debops.cfg`:
+You'll also need to set the `data-home` variable to `/usr/local/share/debops` in your `.debops.cfg`. You can find your `.debops.cfg` at the root of your project.
 
 ```ini
 # .debops.cfg
