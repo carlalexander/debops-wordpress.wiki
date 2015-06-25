@@ -1,3 +1,11 @@
+### Contents
+
+ 1. [What is DebOps for WordPress?](#what-is-debops-for-wordpress)
+ 2. [What problem does it solve?](#what-problem-does-it-solve)
+ 3. [What does it do for you?](#what-does-it-do-for-you)
+
+![DebOps for WordPress](https://cldup.com/7ODJOzazxd-3000x3000.jpeg)
+
 ## What is DebOps for WordPress?
 
 Creating and managing a WordPress server isn't a simple task. "DebOps for WordPress" is a tool that handles all these tasks for you. It'll transform an unconfigured server into a fast and secure WordPress server. No sysadmin knowledge required.
