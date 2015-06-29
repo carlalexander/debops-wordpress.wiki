@@ -7,7 +7,7 @@
 
 # Configuring your server
 
-Now that you created a server, it's time to configure everything. This only requires typing two commands, but each takes between 5 and 10 minutes.
+Now that you [created a server](https://github.com/carlalexander/debops-wordpress/wiki/Creating-a-server), it's time to configure everything. This only requires typing two commands, but each takes between 5 and 10 minutes.
 
 *This page assumes that you've already completed all the [installation steps](https://github.com/carlalexander/debops-wordpress/wiki/Installation). If you haven't or aren't sure, take a moment to go over them.*
 
