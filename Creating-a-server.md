@@ -3,6 +3,7 @@
  1. [Server Requirements](#server-requirements)
  2. [Creating your server](#creating-your-server)
  3. [Pointing your server to a domain](#pointing-your-server-to-a-domain)
+ 4. [Configuring your server](#configuring-your-server)
 
 # Creating a server
 
@@ -37,3 +38,7 @@ The server creation process is a bit different for each cloud hosting provider. 
 Once your server is created, you'll only have an IP address that points to it. While "DebOps for WordPress" works with an IP address, it works better when you have a domain. That's because a lot of the defaults use that domain.
 
 Each server creation page discusses managing a domain with your chosen provider. You can refer to it if you haven't already. Otherwise, you can create a DNS record with your domain registrar that points to your server's IP address.
+
+## Configuring your server
+
+The next step after creating a server is to configure it. You'll want to refer to the "[[Configuring your server]]" page of the wiki for detailed instructions.
