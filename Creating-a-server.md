@@ -37,7 +37,7 @@ The server creation process is a bit different for each cloud hosting provider. 
 
 Once your server is created, you'll only have an IP address that points to it. While "DebOps for WordPress" works with an IP address, it works better when you have a domain. That's because a lot of the defaults use that domain.
 
-Each server creation page discusses managing a domain with your chosen provider. You can refer to it if you haven't already. Otherwise, you can create a DNS record with your domain registrar that points to your server's IP address.
+Each server creation page discusses managing a domain with your chosen provider. You can refer to it if you haven't already. Otherwise, you can create a DNS record with your domain registrar (e.g. Namecheap) that points to your server's IP address.
 
 ## Configuring your server
 
