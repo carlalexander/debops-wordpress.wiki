@@ -38,8 +38,8 @@ $ sudo yum install python-pip
 Due to an [Ansible bug](https://github.com/ansible/ansible/issues/10675), you will need to install a specific version of Ansible.
 
 ```bash
-$ pip uninstall ansible
-$ pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible-1.9.0.1.tar.gz
+$ sudo pip uninstall ansible
+$ sudo pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible-1.9.0.1.tar.gz
 ```
 
 ## Install DebOps
@@ -47,7 +47,7 @@ $ pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible-1.9.
 Installing DebOps is done through pip as well.
 
 ```bash
-$ pip install debops
+$ sudo pip install debops
 ```
 
 ### A note about MacOS X
@@ -55,7 +55,7 @@ $ pip install debops
 For MacOS X users, you'll need to do another step due to another [Ansible bug](https://github.com/ansible/ansible/issues/8555). Replace `{username}` with your own username.
 
 ```bash
-$ ln -s /Users/{username}/Library/Application\ Support/debops /usr/local/share/debops
+$ sudo ln -s ~/Library/Application\ Support/debops /usr/local/share/debops
 ```
 
 You'll also need to set the `data-home` variable to `/usr/local/share/debops` in your `.debops.cfg`. You can find your `.debops.cfg` at the root of your project.
