@@ -52,7 +52,7 @@ $ sudo pip install debops
 
 ### A note about MacOS X
 
-For MacOS X users, you'll need to do another step due to another [Ansible bug](https://github.com/ansible/ansible/issues/8555). Replace `{username}` with your own username.
+For MacOS X users, you'll need to do another step due to another [Ansible bug](https://github.com/ansible/ansible/issues/8555).
 
 ```bash
 $ sudo ln -s ~/Library/Application\ Support/debops /usr/local/share/debops
