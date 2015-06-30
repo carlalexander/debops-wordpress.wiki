@@ -71,6 +71,6 @@ data-home: /usr/local/share/debops
 The last step is to create a local copy of "DebOps for WordPress". This is where you'll make all the configuration changes to customize your WordPress server.
 
 ```bash
-$ git clone git@github.com:carlalexander/debops-wordpress.git
+$ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
 ```
