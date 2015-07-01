@@ -51,4 +51,4 @@ Don't know what these words mean? That's ok! All you need to know is that it's e
 
 DebOps is a set of Ansible [playbooks](http://docs.ansible.com/playbooks.html) and [roles](https://docs.ansible.com/playbooks_roles.html) created by [Maciej Delmanowski](https://github.com/drybjed). It handles all the building blocks required to build one server. But it's powerful enough that you can use it to build an entire data center with it.
 
-DebOps acts as a layer on top of Ansible which adds extra functionality. It handles the creation of project directories and encryption of passwords using external tools. This
+DebOps acts as a layer on top of Ansible which adds extra functionality. It handles things the creation of directories and encryption of passwords using external tools. This removes the need for other tool or scripts to handle them.
