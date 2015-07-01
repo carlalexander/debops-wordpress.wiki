@@ -30,7 +30,7 @@ $ sudo easy_install pip
 On Debian and Ubuntu:
 
 ```bash
-$ sudo apt-get install python-pip
+$ sudo apt-get install python-pip python-dev
 ```
 
 On Fedora:
@@ -53,7 +53,7 @@ $ sudo pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible
 The last tool that you have to install is DebOps. It extends Ansible to add new functionality. You install it with pip as well. Once it's installed, you'll want to update it as well.
 
 ```bash
-$ sudo pip install debops passlib
+$ sudo pip install debops passlib pycrypto
 $ sudo debops-update
 ```
 
