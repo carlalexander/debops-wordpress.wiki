@@ -65,6 +65,6 @@ $ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
 ```
 
-You're now in the root of your project.
+You're now in the root of your project (likely `~/debops-wordpress/`).
 
 *If it's your first time doing this, you should proceed to the [next section](https://github.com/carlalexander/debops-wordpress/wiki/Creating-a-server) of the wiki. It'll explain what you need to do to create a server.*
