@@ -40,7 +40,7 @@ $ sudo yum install python-pip
 
 ## Install Ansible
 
-Due to an [Ansible bug](https://github.com/ansible/ansible/issues/10675), you will need to install a specific version of Ansible.
+Ansible is the server configuration tool that'll configure your server for you. Due to an [Ansible bug](https://github.com/ansible/ansible/issues/10675), you'll need to install a specific version of Ansible. Just follow the steps below. This will uninstall Ansible (if it's installed) and install the bug-free version.
 
 ```bash
 $ sudo pip uninstall ansible
@@ -49,27 +49,11 @@ $ sudo pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible
 
 ## Install DebOps
 
-Installing DebOps is done through pip as well.
+The last tool that you have to install is DebOps. It extends Ansible to add new functionality. You install it with pip as well. Once it's installed, you'll want to update it as well.
 
 ```bash
 $ sudo pip install debops
-```
-
-### A note about MacOS X
-
-For MacOS X users, you'll need to do another step due to another [Ansible bug](https://github.com/ansible/ansible/issues/8555).
-
-```bash
-$ sudo ln -s ~/Library/Application\ Support/debops /usr/local/share/debops
-```
-
-You'll also need to set the `data-home` variable to `/usr/local/share/debops` in your `.debops.cfg`. You can find your `.debops.cfg` at the root of your project.
-
-```ini
-# .debops.cfg
-
-[paths]
-data-home: /usr/local/share/debops
+$ sudo debops-update
 ```
 
 ## Creating your project
@@ -80,3 +64,7 @@ The last step is to create a local copy of "DebOps for WordPress". This is where
 $ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
 ```
+
+You're now in the root of your project.
+
+*If it's your first time doing this, you should proceed to the [next section](https://github.com/carlalexander/debops-wordpress/wiki/Creating-a-server) of the wiki. It'll explain what you need to do to create a server.*
