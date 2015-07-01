@@ -18,7 +18,7 @@ There's a workaround to use "DebOps for WordPress" with Windows. You're going to
 
 ## Install pip
 
-The easiest way to install Ansible and DebOps is with [pip](https://pip.pypa.io). If it isn't already installed, you can install it using one of the following command lines.
+The easiest way to install Ansible and DebOps is with [pip](https://pip.pypa.io). It's a tool used to install Python packages on your computer. You can install it using one of the commands below. If you're not sure if it's installed, you can install it again. Nothing will happen.
 
 On MacOS X:
 
@@ -52,7 +52,7 @@ $ sudo pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible
 Installing DebOps is done through pip as well.
 
 ```bash
-$ pip install debops
+$ sudo pip install debops
 ```
 
 ### A note about MacOS X
@@ -60,7 +60,7 @@ $ pip install debops
 For MacOS X users, you'll need to do another step due to another [Ansible bug](https://github.com/ansible/ansible/issues/8555).
 
 ```bash
-$ ln -s ~/Library/Application\ Support/debops /usr/local/share/debops
+$ sudo ln -s ~/Library/Application\ Support/debops /usr/local/share/debops
 ```
 
 You'll also need to set the `data-home` variable to `/usr/local/share/debops` in your `.debops.cfg`. You can find your `.debops.cfg` at the root of your project.
