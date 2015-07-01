@@ -30,13 +30,13 @@ $ sudo easy_install pip
 On Debian and Ubuntu:
 
 ```bash
-$ sudo apt-get install python-pip python-dev
+$ sudo apt-get install python-pip python-dev git
 ```
 
 On Fedora:
 
 ```bash
-$ sudo yum install python-pip
+$ sudo yum install python-pip python-dev git
 ```
 
 ## Install Ansible
