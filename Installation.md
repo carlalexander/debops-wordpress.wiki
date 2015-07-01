@@ -4,6 +4,7 @@
  2. [Install Ansible](#install-ansible)
  3. [Install DebOps](#install-debops)
  4. [Creating your project](#creating-your-project)
+ 5. [Your next step](#your-next-step)
 
 # Installation
 
@@ -65,6 +66,8 @@ $ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
 ```
 
-You're now in the root of your project (likely `~/debops-wordpress/`).
+You're now in the root of your project (in most cases `~/debops-wordpress/`).
 
-*If it's your first time doing this, you should proceed to the [next section](https://github.com/carlalexander/debops-wordpress/wiki/Creating-a-server) of the wiki. It'll explain what you need to do to create a server.*
+## Your next step
+
+So you've installed all the tools you need to use "DebOps for WordPress". You also created your project. It’s now time to [configure and build your server](https://github.com/carlalexander/debops-wordpress/wiki/Creating-a-server).
