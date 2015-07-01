@@ -63,6 +63,7 @@ You'll also need to set the `data-home` variable to `/usr/local/share/debops` in
 ```ini
 # .debops.cfg
 
+[paths]
 data-home: /usr/local/share/debops
 ```
 
