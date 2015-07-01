@@ -9,7 +9,9 @@
 # Installation
 
 A note about Ansible:
->Ansible manages servers in an "agentless" manner. That means that there's no need to install anything on your server before using it. It does everything from your computer. For more details about Ansible and DebOps, click [here](https://github.com/carlalexander/debops-wordpress/wiki#what-is-it-made-of).
+>Ansible manages servers in an "agentless" manner. That means that there's no need to install anything on your server before using it. It does everything from your computer. 
+>
+>*For more details about Ansible and DebOps, click [here](https://github.com/carlalexander/debops-wordpress/wiki#what-is-it-made-of).*
 
 This means there's nothing to install on your server. You don't need a server yet. Everything in this section takes place on your computer. 
 
