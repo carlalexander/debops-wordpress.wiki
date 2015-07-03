@@ -3,7 +3,8 @@
  1. [Add your server to the hosts file](#add-your-server-to-the-hosts-file)
  2. [Run the common DebOps playbook](#run-the-common-debops-playbook)
  3. [Run the WordPress DebOps playbook](#run-the-wordpress-playbook)
- 4. [Connecting to your configured server](#connecting-to-your-configured-server)
+ 4. [Connecting to your server](#connecting-to-your-server)
+ 5. [Your server is configured!](#your-server-is-configured)
 
 # Configuring your server
 
@@ -31,13 +32,13 @@ wordpress.example.com
 
 Your first step is to install and configure all essential services of your server. This creates the foundation needed to install and configure WordPress. You just need to type this command to get started.
 
-```bash
-debops -u root
+```console
+$ debops -u root
 ```
 
 You'll get the following warning almost right away.
 
-```bash
+```console
 PLAY [Gather default and custom facts] ****************************************
 
 GATHERING FACTS ***************************************************************
@@ -52,17 +53,22 @@ Type `yes` and Enter to continue. This step can take 5-10 minutes. So go grab a 
 
 Now, you still don't have a configured WordPress site. You still need to install and configure WordPress. This is done using this command.
 
-```bash
-debops wordpress -u root
+```console
+$ debops wordpress -u root
 ```
 You don't need to wait for a prompt this time. You can just sit and relax. This step can take 5-10 minutes as well.
 
-## Connecting to your configured server
+## Connecting to your server
 
-Once the second script is done, you'll have a server that's configured and functional. You can visit your WordPress site at `wordpress.example.com` (replace this with the address you used).
+Once the second script is done, you'll have a server that's configured and functional. You can connect to it using SSH. By default, you have to specify the root account.
 
-You can also connect to it using SSH. By default, you have to specify the root account.
-
-```bash
-ssh wordpress.example.com -l root
+```console
+$ ssh wordpress.example.com -l root
 ```
+
+## Your server is configured!
+
+That's it! The only thing left is for you to use it now! You'll want to refer to the "[[Using your WordPress site]]" page of the wiki for detailed instructions.
+
+
+
