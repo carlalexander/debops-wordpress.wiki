@@ -6,6 +6,7 @@
 
  * [[Creating a server]]
  * [[Configuring your server]]
+ * [[Using your WordPress site]]
 
 **Adjusting performance**
 
