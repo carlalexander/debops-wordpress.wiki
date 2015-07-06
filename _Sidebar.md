@@ -12,6 +12,11 @@
 
  * [[Recommended plugins]]
 
+**Troubleshooting**
+
+ * [[Known issues]]
+
+
 **Appendix**
 
  * [[Create a Digital Ocean droplet]]
