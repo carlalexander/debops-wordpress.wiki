@@ -6,7 +6,7 @@
  4. [Customizing your WordPress site](#customizing-your-wordpress-site)
  5. [Configuring a new server](#configuring-a-new-server)
 
-# How to customize your WordPress server
+# How to customize your server
 
 You created your first WordPress server, but it isn't quite the way you want it. You want more than the default configuration options. This guide will help you do that.
 
