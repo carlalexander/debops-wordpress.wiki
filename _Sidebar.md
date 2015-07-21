@@ -12,6 +12,10 @@
 
  * [[Recommended plugins]]
 
+**Cookbook**
+
+ * [[How to customize your server]]
+
 **Troubleshooting**
 
  * [[Known issues]]
