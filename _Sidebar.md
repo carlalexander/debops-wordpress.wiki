@@ -15,6 +15,7 @@
 **Cookbook**
 
  * [[How to customize your server]]
+ * [[How to manage additional users]]
 
 **Troubleshooting**
 
