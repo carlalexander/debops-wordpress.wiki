@@ -1,10 +1,9 @@
 ### Contents
 
  1. [Install pip](#install-pip)
- 2. [Install Ansible](#install-ansible)
- 3. [Install DebOps](#install-debops)
- 4. [Creating your project](#creating-your-project)
- 5. [Your next step](#your-next-step)
+ 2. [Install Ansible and DebOps](#install-ansible-and-debops)
+ 3. [Creating your project](#creating-your-project)
+ 4. [Your next step](#your-next-step)
 
 # Installation
 
