@@ -41,21 +41,12 @@ On Fedora:
 $ sudo yum install python-pip python-dev git
 ```
 
-## Install Ansible
+## Install Ansible and DebOps
 
-Ansible is the server configuration tool that'll configure your server for you. Due to an [Ansible bug](https://github.com/ansible/ansible/issues/10675), you'll need to install a specific version of Ansible. Just follow the steps below. This will uninstall Ansible (if it's installed) and install the bug-free version.
-
-```bash
-$ sudo pip uninstall ansible
-$ sudo pip install -Iv https://pypi.python.org/packages/source/a/ansible/ansible-1.9.0.1.tar.gz
-```
-
-## Install DebOps
-
-The last tool that you have to install is DebOps. It extends Ansible to add new functionality. You install it with pip as well. Once it's installed, you'll want to update it as well.
+Ansible is the server configuration tool that'll configure your server for you. Meanwhile, DebOps extends Ansible to add new functionality to it. You can install both of them and their prerequisites using the commands below. Once it's installed, you'll want to update DebOps as well.
 
 ```bash
-$ sudo pip install debops passlib pycrypto
+$ sudo pip install ansible debops passlib pycrypto
 $ sudo debops-update
 ```
 
