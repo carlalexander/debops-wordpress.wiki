@@ -64,7 +64,7 @@ So what do these options do?
 
 ## Configuring a new server
 
-You'll need to configure a brand new server for these changes to take effect. You'll need to create a new server with your cloud hosting provider. Once your new server is up and running, you'll want run both debops commands.
+You'll need to configure a brand new server for these changes to take effect. You'll need to create a new server with your cloud hosting provider. Once your new server is up and running, you'll want run both `debops` commands.
 
 ```console
 $ debops -u root
