@@ -2,7 +2,7 @@
 
  1. [A note about creating a multisite network](#a-note-about-creating-a-multisite-network)
  2. [Configuring a site as a multisite network](#configuring-a-site-as-a-multisite-network)
- 3. [Configuring a multisite network to use subdomains](#configuring-a-multisite network-to-use-subdomains)
+ 3. [Configuring a multisite network to use subdomains](#configuring-a-multisite-network-to-use-subdomains)
  4. [Configuring the server](#configuring-the-server)
 
 # How to create a multisite network
