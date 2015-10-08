@@ -7,7 +7,7 @@
 
 # How to create a multisite network
 
-Multisite network is a powerful feature of WordPress. It lets manage multiple blogs from a single WordPress installation. This guide will help you create a multisite network using DebOps.
+Multisite network is a powerful feature of WordPress. It lets you manage multiple blogs from a single WordPress installation. This guide will help you create a multisite network using DebOps.
 
 It'll show you how to do it when creating a new WordPress site (ideal) or converting one to multisite. You'll also see how to configure your multisite network to use subdirectories or subdomains.
 
@@ -43,7 +43,7 @@ wordpress_multisite_subdomains: True
 wordpress_nginx_server_name: [ 'wordpress.example.com', 'test.wordpress.example.com' ]
 ```
 
-`wordpress_multisite_subdomains` tells DebOps to configure the multisite network to use subdomains instead subdirectories. You also need to configure Nginx to listen for other subdomains besides `wordpress.example.com`. The `wordpress_nginx_server_name` option is in charge of that. It's comma separated list of domain names that Nginx will listen to for your network site. 
+`wordpress_multisite_subdomains` tells DebOps to configure the multisite network to use subdomains instead of subdirectories. You also need to configure Nginx to listen for other subdomains besides `wordpress.example.com`. The `wordpress_nginx_server_name` option is in charge of that. It's a list of domain names that Nginx will listen to for your network site.
 
 If you don't feel like entering a new domain name every time, you can use `*` as a wildcard. Your list of domain names would then be `[ 'wordpress.example.com', '*.wordpress.example.com' ]`. Even with the wildcard, you still need to keep `wordpress.example.com`. That's because the wildcard does not work for the top level domain.
 
