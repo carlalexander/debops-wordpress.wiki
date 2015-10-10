@@ -17,6 +17,7 @@
  * [[How to customize your server]]
  * [[How to create a multisite network]]
  * [[How to manage additional users]]
+ * [[How to secure your WordPress site]]
 
 **Troubleshooting**
 
