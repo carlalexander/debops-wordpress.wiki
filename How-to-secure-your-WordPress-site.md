@@ -8,7 +8,9 @@
 
 # How to secure your WordPress site
 
-Security is an important aspect of any WordPress site. DebOps already puts a lot of focus on securing your server. You don't have to worry about that. That said, there are still extra steps that you can take to secure your WordPress site even further. This guide will go over those extra steps. 
+Security is an important aspect of any WordPress site. DebOps already puts a lot of focus on securing your server. You don't have to worry about that. 
+
+That said, there are still extra steps that you can take to secure your WordPress site even further. This guide will go over those extra steps. 
 
 *This guide assumes that you're familiar with how to customize your server. If you don't know how or aren't sure, take a moment to go over [this guide](https://github.com/carlalexander/debops-wordpress/wiki/How-to-customize-your-server) first.*
 
