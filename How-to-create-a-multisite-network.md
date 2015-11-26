@@ -7,7 +7,7 @@
 
 # How to create a multisite network
 
-Multisite network is a powerful feature of WordPress. It lets you manage multiple blogs from a single WordPress installation. This guide will help you create a multisite network using DebOps.
+Multisite network is a powerful WordPress feature. It lets you manage multiple blogs from a single WordPress installation. This guide will help you create a multisite network using DebOps.
 
 It'll show you how to do it when creating a new WordPress site (ideal) or converting one to multisite. You'll also see how to configure your multisite network to use subdirectories or subdomains.
 
