@@ -45,7 +45,7 @@ $ sudo yum install python-pip python-dev git
 Ansible is the server configuration tool that'll configure your server for you. Meanwhile, DebOps extends Ansible to add new functionality to it. You can install both of them and their prerequisites using the commands below. Once it's installed, you'll want to update DebOps as well.
 
 ```bash
-$ sudo pip install ansible debops passlib pycrypto
+$ sudo pip install ansible==1.9.4 debops passlib pycrypto
 $ sudo debops-update
 ```
 
@@ -56,7 +56,6 @@ The last step is to create a local copy of "DebOps for WordPress". This is where
 ```bash
 $ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
-$ git checkout tags/v0.1.0
 ```
 
 You're now in the root of your project (in most cases `~/debops-wordpress/`).
