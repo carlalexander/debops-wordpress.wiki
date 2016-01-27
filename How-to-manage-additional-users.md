@@ -10,7 +10,7 @@
 
 It's not uncommon to give access to a server to more than one user. Most of us don't work alone. You might need someone else to connect to your server. In those situations, you need more than the default `root` user. This guide will help you manage these new users.
 
-You'll learn what to do to create a new user. It'll teach you what you need to do to make him an administrator. You'll also see how to remove a user that you created.
+You'll learn what to do to create a new user. It'll teach you what you need to do to make them an administrator. You'll also see how to remove a user that you created.
 
 *This guide assumes that you're familiar with how to customize your server. If you don't know how or aren't sure, take a moment to go over [this guide](https://github.com/carlalexander/debops-wordpress/wiki/How-to-customize-your-server) first.*
 
