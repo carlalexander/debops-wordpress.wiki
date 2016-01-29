@@ -27,7 +27,3 @@ still need to download images on your page. If they aren't compressed, this can 
 performance. [TinyPNG](https://wordpress.org/plugins/tiny-compress-images/) takes care of that. It's
 [been found](https://www.mattcromwell.com/battle-of-the-image-compression-wordpress-plugins/) to give the
 best result in terms of compression.
-
-## RICG Responsive Images
-
-Even with proper compression, your site might still feel slow on mobile devices. You want to make sure that you use the right image for the right devices. The "[RICG Responsive Images](https://wordpress.org/plugins/ricg-responsive-images/)" plugin will take care of all of that for you.
