@@ -5,6 +5,7 @@
  3. [Keeping a plugin up-to-date](#keeping-a-plugin-up-to-date)
  4. [Removing an existing plugin](#removing-an-existing-plugin)
  5. [Managing a plugin on a multisite network](#managing-a-plugin-on-a-multisite-network)
+ 6. [Updating your server](#updating-your-server)
 
 # How to manage WordPress plugins
 
@@ -79,4 +80,12 @@ wordpress_multisite: True
 wordpress_plugins:
   - name: 'ricg-responsive-images'
     network: False
+```
+
+## Updating your server
+
+You don't need to create a new server to manage WordPress plugins. DebOps can update an existing server with the plugin changes you defined in `wordpress_plugins`. You just need to run the WordPress DebOps playbook.
+
+```console
+$ debops wordpress -u root
 ```
