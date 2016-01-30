@@ -75,3 +75,9 @@ wordpress_ssl_key: '/absolute/path/to/certificate.key'
 `wordpress_ssl` is a flag that determines whether DebOps will configure your site to use SSL encryption or not. By default, the option value is `false`. You first need to set the value to `True`.
 
 It's also necessary to tell DebOps where your certificate files are on your computer. DebOps will copy them to your server during the configuration process. `wordpress_ssl_crt` and `wordpress_ssl_key` are the options that DebOps will look at to do that. These should be absolute paths to your certificate files on your computer. Relative paths will not work.
+
+If you already have an existing server, you'll need to run the WordPress DebOps playbook again. DebOps will then update the configuration of your server so that it uses SSL encryption.
+
+```console
+$ debops wordpress -u root
+```
