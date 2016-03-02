@@ -16,19 +16,27 @@ Before you begin, make sure that you've created an [SSH key in Digital Ocean](ht
 
 You want to click on `Create droplet` in the Digital Ocean control panel
 
-![Top of the page](https://cldup.com/XgYCnEdxDi-3000x3000.png)
+![Linux distribution](https://cldup.com/Y09WO9g-YQ.png)
 
-Replace `debops-wordpress` with the name that you want for your server. DebOps will use that name to store all server specific passwords in the `secret` directory.
+The first step is to select your Linux distribution. The default Ubuntu version (14.04 x64) is the best option here. 
 
-![Middle of the page](https://cldup.com/sxP782VXgk-3000x3000.png)
+![Droplet size](https://cldup.com/6NHJ-cON04.png)
 
-Select a region that fits best for you. You don't need to select anything under `Available Settings`.
+Next, you want to select the size of your droplet. In most cases, the smallest droplet is good enough. DebOps will configure a high-performance server even on the smallest Digital Ocean droplet.
 
-![Bottom of the page](https://cldup.com/TbpF9QZJx--3000x3000.png)
+![Data center region](https://cldup.com/-qzRwoXjU3.png)
 
-The last step is to select your Linux. The default Ubuntu version (14.04 x64) is the best option here. Make sure to also select an SSH key for the server.
+Afterwards, you want to select a data center region. Pick the one that fits best for you. In general, it's better to pick one that's close to you. That way, DebOps can configure your server faster.
 
-Press `Create Droplet` and wait for your server to come online.
+![Additional options](https://cldup.com/-1na9Ss87F.png)
+
+You don't need to select anything under `Select additional options`. That said, you need to select an SSH key under `Add your SSH keys`. DebOps won't be able to configure your server if you don't select the one for your computer.
+
+![Finalize](https://cldup.com/Sn4O00iQrL-3000x3000.png)
+
+Replace `wordpress.example.com` with the name that you want for your server. It's important that the name follows the same format as `wordpress.example.com`. You're going to need to configure your DNS to point the IP address of your server to it. DebOps will also use that name to store all server specific passwords in the `secret` directory.
+
+Once you're done, press `Create Droplet` and wait for your server to come online.
 
 ## Setting up your domain
 
