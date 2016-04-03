@@ -16,7 +16,7 @@ Before you begin, make sure that you've created an [SSH key in Digital Ocean](ht
 
 You want to click on `Create droplet` in the Digital Ocean control panel
 
-![Linux distribution](https://cldup.com/Y09WO9g-YQ.png)
+![Linux distribution](https://cldup.com/DjYqJwGiN7-3000x3000.png)
 
 The first step is to select your Linux distribution. The default Ubuntu version (14.04 x64) is the best option here. 
 
