@@ -23,7 +23,7 @@ username: admin (default)
 password: generated (read below)
 ```
 
-The default username is going to be `admin`. DebOps generates a unique password for you. You'll find it under `secret/credentials/debops-wordpress/wordpress/admin/password`. You'll have to replace `debops-wordpress` with the name of the server you chose earlier. 
+The default username is going to be `admin`. DebOps generates a unique password for you. You'll find it under `secret/wordpress/wordpress.example.com/credentials/admin/password`. You'll have to replace `wordpress.example.com` with the name of the server you chose earlier. 
 
 ## Connecting to the WordPress database
 
@@ -42,4 +42,4 @@ username: wordpress (default)
 password: generated (read below)
 ```
 
-The default username is going to be `wordpress`. DebOps generates a unique password for you. You'll find it under `secret/credentials/debops-wordpress/mariadb/wordpress/password`. You'll have to replace `debops-wordpress` with the name of the server you chose earlier. 
+The default username is going to be `wordpress`. DebOps generates a unique password for you. You'll find it under `secret/mariadb/wordpress.example.com/credentials/wordpress/password`. You'll have to replace `wordpress.example.com` with the name of the server you chose earlier. 
