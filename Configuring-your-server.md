@@ -14,14 +14,14 @@ Now that you [created a server](https://github.com/carlalexander/debops-wordpres
 
 ## Add your server to the hosts file
 
-Before you can begin, you'll need to add the address of your new server to the `hosts` file. It's found in `inventory` directory of your project. The address needs to be added under both the `[all_servers]` and `[wordpress]`. 
+Before you can begin, you'll need to add the address of your new server to the `hosts` file. It's found in `inventory` directory of your project. The address needs to be added under both the `[debops_all_hosts]` and `[wordpress]`. 
 
 If you haven't configured a domain, you should replace `wordpress.example.com` with the IP address of your server.
 
 ```ini
 # inventory/hosts
 
-[all_servers]
+[debops_all_hosts]
 wordpress.example.com
 
 [wordpress]
