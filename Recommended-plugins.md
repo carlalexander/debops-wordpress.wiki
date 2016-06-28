@@ -3,7 +3,6 @@
  1. [Varnish HTTP Purge](#varnish-http-purge)
  2. [Redis Object Cache](#redis-object-cache)
  3. [TinyPNG](#tinypng)
- 4. [RICG Responsive Images](#ricg-responsive-images)
 
 # Recommended plugins
 
