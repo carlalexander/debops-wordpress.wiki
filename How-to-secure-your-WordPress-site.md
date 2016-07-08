@@ -5,6 +5,8 @@
  3. [Change the default WordPress table prefix](#change-the-default-wordpress-table-prefix)
  4. [Disable file editing](#disable-file-editing)
  5. [Configure the site to use SSL encryption](#configure-the-site-to-use-ssl-encryption)
+   * [SSL Providers](#ssl-providers)
+   * [Applying your changes](#applying-your-changes)
 
 # How to secure your WordPress site
 
@@ -68,13 +70,53 @@ While using SSL encryption isn’t mandatory yet, it’s getting closer every da
 # inventory/host_vars/wordpress.example.com/vars.yml
 
 wordpress_ssl: True
+```
+
+`wordpress_ssl` is the flag that determines whether DebOps will configure your site to use SSL encryption or not. By default, it's set to `false`. Changing it to `true` is the only thing that you need to do to enable SSL encryption on your WordPress site. This will create a free certificate using the [Let's encrypt](https://letsencrypt.org/) certificate authority. This is the default SSL certificate provider.
+
+### SSL Providers
+
+You can control the SSL certificate provider using the `wordpress_ssl_provider` option. You can set the option value to one of these three values: `letsencrypt` (default), `manual` or `selfsigned`. These represent the three currently supported SSL certificate providers.
+
+#### Let's encrypt
+
+```yml
+# inventory/host_vars/wordpress.example.com/vars.yml
+
+wordpress_ssl: True
+wordpress_ssl_provider: 'letsencrypt' # Default, not necessary.
+```
+
+As mentioned earlier, `letsencrypt` is the default SSL certificate provider. By default, it'll create a certificate for the `wordpress_domain`. If `wordpress_domain` points to a root domain (e.g. `example.com`), DebOps will also create a certificate for the `www` subdomain (e.g. `www.example.com`).
+
+#### Manual
+
+```yml
+# inventory/host_vars/wordpress.example.com/vars.yml
+
+wordpress_ssl: True
+wordpress_ssl_provider: 'manual'
 wordpress_ssl_crt: '/absolute/path/to/certificate.crt'
 wordpress_ssl_key: '/absolute/path/to/certificate.key'
 ```
 
-`wordpress_ssl` is a flag that determines whether DebOps will configure your site to use SSL encryption or not. By default, the option value is `false`. You first need to set the value to `True`.
+`manual` is the SSL certificate provider that you want to use when you by an SSL certificate from a certificate authority (e.g. RapidSSL). With the `manual` provider, DebOps also needs to copy over your purchased certificates to your server. That's why you also need to set both the `wordpress_ssl_crt` and `wordpress_ssl_key` options. 
 
-It's also necessary to tell DebOps where your certificate files are on your computer. DebOps will copy them to your server during the configuration process. `wordpress_ssl_crt` and `wordpress_ssl_key` are the options that DebOps will look at to do that. These should be absolute paths to your certificate files on your computer. Relative paths will not work.
+These should point to the `crt` and `key` files that you received from the certificate authority. You should also use absolute paths to point to the certificate files on your computer. Relative paths will not work.
+
+
+#### Self-signed
+
+```yml
+# inventory/host_vars/wordpress.example.com/vars.yml
+
+wordpress_ssl: True
+wordpress_ssl_provider: 'selfsigned'
+```
+
+The `selfsigned` certificate provider generates a fake SSL certificate. You should only use this provider for local development environments. That's because most browsers do not recognize these types of certificates. They will show you a warning (or worse an error) when you try to load a site that uses a self-signed certificate.
+
+### Applying your changes
 
 If you already have an existing server, you'll need to run the WordPress DebOps playbook again. DebOps will then update the configuration of your server so that it uses SSL encryption.
 
