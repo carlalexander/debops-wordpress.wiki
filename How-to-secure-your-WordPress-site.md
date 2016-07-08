@@ -6,7 +6,7 @@
  4. [Disable file editing](#disable-file-editing)
  5. [Configure the site to use SSL encryption](#configure-the-site-to-use-ssl-encryption)
    * [SSL Providers](#ssl-providers)
-   * [Applying your changes](#applying-your-changes)
+ 6. [Updating your server](#updating-your-server)
 
 # How to secure your WordPress site
 
@@ -116,7 +116,7 @@ wordpress_ssl_provider: 'selfsigned'
 
 The `selfsigned` certificate provider generates a fake SSL certificate. You should only use this provider for local development environments. That's because most browsers do not recognize these types of certificates. They will show you a warning (or worse an error) when you try to load a site that uses a self-signed certificate.
 
-### Applying your changes
+## Updating your server
 
 If you already have an existing server, you'll need to run the WordPress DebOps playbook again. DebOps will then update the configuration of your server so that it uses SSL encryption.
 
