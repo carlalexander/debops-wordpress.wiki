@@ -51,22 +51,23 @@ Don't forget to use the address of your server and not `wordpress.example.com`.
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_admin_email: 'wordpress@example.com'
-wordpress_admin_username: 'wordpress'
-wordpress_title: 'An Example Site'
+wordpress__admin_email: 'wordpress@example.com'
+wordpress__admin_username: 'wordpress'
+wordpress__title: 'An Example Site'
 ```
 
 So what do these options do? 
 
- * `wordpress_admin_email` changes admin account's email address to `wordpress@example.com`. 
- * `wordpress_admin_username` makes the username of the admin account `wordpress` instead of `admin`. 
- * `wordpress_title` changes the default site title to `An Example Site`.
+ * `wordpress__admin_email` changes admin account's email address to `wordpress@example.com`. 
+ * `wordpress__admin_username` makes the username of the admin account `wordpress` instead of `admin`. 
+ * `wordpress__title` changes the default site title to `An Example Site`.
 
 ## Configuring a new server
 
-You'll need to configure a brand new server for these changes to take effect. You'll need to create a new server with your cloud hosting provider. Once your new server is up and running, you'll want to run both `debops` commands.
+You'll need to configure a brand new server for these changes to take effect. You'll need to create a new server with your cloud hosting provider. Once your new server is up and running, you'll want to run the `debops` commands.
 
 ```console
-$ debops -u root
-$ debops wordpress -u root
+$ debops bootstrap -u root
+$ debops
+$ debops wordpress
 ```
