@@ -29,6 +29,7 @@ You're not a hosting company either. There's a lot going under the hood of a ser
 
  * Automatic updates
  * MySQL backups
+ * [Let's encrypt](https://letsencrypt.org/) SSL certificates
  * Fail2ban
  * Firewall
  * And a lot more
@@ -37,8 +38,7 @@ On top of all that, you'll also have a working WordPress installation using:
 
 * Nginx
 * MariaDB (MySQL replacement)
-* HHVM
-* PHP-FPM (automatic fallback)
+* PHP 7.0
 * Redis
 * WP-CLI
 * Varnish (optimized for WordPress)
