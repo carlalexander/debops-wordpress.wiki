@@ -16,15 +16,15 @@ Before you begin, make sure that you've created an [SSH key in Digital Ocean](ht
 
 You want to click on `Create droplet` in the Digital Ocean control panel
 
-![Linux distribution](https://cldup.com/DjYqJwGiN7-3000x3000.png)
+![Linux distribution](https://cldup.com/-gGUBN_VQG-3000x3000.png)
 
-The first step is to select your Linux distribution. The default Ubuntu version (14.04 x64) is the best option here. 
+The first step is to select your Linux distribution. The default Ubuntu version (16.04.1 x64) is the option that you want to pick here. 
 
-![Droplet size](https://cldup.com/6NHJ-cON04.png)
+![Droplet size](https://cldup.com/n_AhPqTSeY.png)
 
 Next, you want to select the size of your droplet. In most cases, the smallest droplet is good enough. DebOps will configure a high-performance server even on the smallest Digital Ocean droplet.
 
-![Data center region](https://cldup.com/-qzRwoXjU3.png)
+![Data center region](https://cldup.com/_9_3OD8x4j-3000x3000.png)
 
 Afterwards, you want to select a data center region. Pick the one that fits best for you. In general, it's better to pick one that's close to you. That way, DebOps can configure your server faster.
 
