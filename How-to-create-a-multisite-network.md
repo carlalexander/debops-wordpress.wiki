@@ -26,10 +26,10 @@ Configuring your WordPress site as a multisite network is quite simple. You just
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_multisite: True
+wordpress__multisite: True
 ```
 
-`wordpress_multisite` determines if DebOps will configure the site as a multisite network or not. By default, DebOps will configure the multisite network to use subdirectories. No other configurations options are necessary.
+`wordpress__multisite` determines if DebOps will configure the site as a multisite network or not. By default, DebOps will configure the multisite network to use subdirectories. No other configurations options are necessary.
 
 ## Configuring a multisite network to use subdomains
 
@@ -38,12 +38,12 @@ If you want to use subdomains instead of subdirectories, you'll need to add a fe
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_multisite: True
-wordpress_multisite_subdomains: True
-wordpress_nginx_server_name: [ 'wordpress.example.com', 'test.wordpress.example.com' ]
+wordpress__multisite: True
+wordpress__multisite_subdomains: True
+wordpress__nginx__server_name: [ 'wordpress.example.com', 'test.wordpress.example.com' ]
 ```
 
-`wordpress_multisite_subdomains` tells DebOps to configure the multisite network to use subdomains instead of subdirectories. You also need to configure Nginx to listen for other subdomains besides `wordpress.example.com`. The `wordpress_nginx_server_name` option is in charge of that. It's a list of domain names that Nginx will listen to for your network site.
+`wordpress__multisite_subdomains` tells DebOps to configure the multisite network to use subdomains instead of subdirectories. You also need to configure Nginx to listen for other subdomains besides `wordpress.example.com`. The `wordpress__nginx__server_name` option is in charge of that. It's a list of domain names that Nginx will listen to for your network site.
 
 If you don't feel like entering a new domain name every time, you can use `*` as a wildcard. Your list of domain names would then be `[ 'wordpress.example.com', '*.wordpress.example.com' ]`. Even with the wildcard, you still need to keep `wordpress.example.com`. That's because the wildcard does not work for the top level domain.
 
@@ -51,15 +51,16 @@ It's also worth noting that DebOps does not add new DNS records for your subdoma
 
 ## Configuring the server
 
-If you're creating a new WordPress site as a multisite network, you need to configure a brand new server. That means that you need to create a new server with your cloud hosting provider. Once your new server is up and running, you'll want run both `debops` commands.
+If you're creating a new WordPress site as a multisite network, you need to configure a brand new server. That means that you need to create a new server with your cloud hosting provider. Once your new server is up and running, you'll want run the `debops` commands.
 
 ```console
-$ debops -u root
-$ debops wordpress -u root
+$ debops bootstrap -u root
+$ debops
+$ debops wordpress
 ```
 
 If you converted an existing site to a multisite network, you do not need to go through all these steps. You only need DebOps to update the configuration of your server. You can do that by running the WordPress DebOps playbook.
 
 ```console
-$ debops wordpress -u root
+$ debops wordpress
 ```
