@@ -17,12 +17,12 @@ You'll learn how to perform common plugin tasks. It'll teach you how to install,
 
 ## Installing a new plugin
 
-DebOps lets you manage plugins using the `wordpress_plugins` option. `wordpress_plugins` is the list of plugins that DebOps controls on your server. To install a new plugin, you just need to add the plugin slug to it. Here's an example:
+DebOps lets you manage plugins using the `wordpress__plugins` option. `wordpress__plugins` is the list of plugins that DebOps controls on your server. To install a new plugin, you just need to add the plugin slug to it. Here's an example:
 
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_plugins:
+wordpress__plugins:
   - name: 'ricg-responsive-images'
 ```
 
@@ -35,7 +35,7 @@ Deactivating a plugin is quite simple. You only need to add `enabled: False` bel
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_plugins:
+wordpress__plugins:
   - name: 'ricg-responsive-images'
     enabled: False
 ```
@@ -49,7 +49,7 @@ You can also have DebOps update plugins for you. You just need to add `state: 'l
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_plugins:
+wordpress__plugins:
   - name: 'ricg-responsive-images'
     state: 'latest'
 ```
@@ -63,29 +63,29 @@ To remove a plugin, you just need to set the `state: 'absent'` below any plugin 
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_plugins:
+wordpress__plugins:
   - name: 'ricg-responsive-images'
     state: 'absent'
 ```
 
 ## Managing a plugin on a multisite network
 
-Things are a bit different if you use a multisite network. If you have the `wordpress_multisite` set to `True`, plugins are network activated by default. You can change this behavior by setting `network: False` (as shown below). This tells DebOps to only activate the plugin on the main WordPress site and not the network.
+Things are a bit different if you use a multisite network. If you have the `wordpress__multisite` set to `True`, plugins are network activated by default. You can change this behaviour by setting `network: False` (as shown below). This tells DebOps to only activate the plugin on the main WordPress site and not the network.
 
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-wordpress_multisite: True
+wordpress__multisite: True
 
-wordpress_plugins:
+wordpress__plugins:
   - name: 'ricg-responsive-images'
     network: False
 ```
 
 ## Updating your server
 
-You don't need to create a new server to manage WordPress plugins. DebOps can update an existing server with the plugin changes you defined in `wordpress_plugins`. You just need to run the WordPress DebOps playbook.
+You don't need to create a new server to manage WordPress plugins. DebOps can update an existing server with the plugin changes you defined in `wordpress__plugins`. You just need to run the WordPress DebOps playbook.
 
 ```console
-$ debops wordpress -u root
+$ debops wordpress
 ```
