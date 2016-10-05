@@ -1,10 +1,9 @@
 ### Contents
 
- 1. [Creating a user for yourself](#creating-a-user-for-yourself)
- 2. [Adding another user](#adding-another-user)
- 3. [Making a user an administrator](#making-a-user-an-administrator)
- 4. [Removing an existing user](#removing-an-existing-user)
- 5. [Updating your server](#updating-your-server)
+ 1. [Adding another user](#adding-another-user)
+ 2. [Making a user an administrator](#making-a-user-an-administrator)
+ 3. [Removing an existing user](#removing-an-existing-user)
+ 4. [Updating your server](#updating-your-server)
 
 # How to manage additional users
 
@@ -13,20 +12,6 @@ It's not uncommon to give access to a server to more than one user. Most of us d
 You'll learn what to do to create a new user. It'll teach you what you need to do to make them an administrator. You'll also see how to remove a user that you created.
 
 *This guide assumes that you're familiar with how to customize your server. If you don't know how or aren't sure, take a moment to go over [this guide](https://github.com/carlalexander/debops-wordpress/wiki/How-to-customize-your-server) first.*
-
-## Creating a user for yourself
-
-There are a lot of situations where you'll only want to create a user for yourself. Lucky for you, DebOps already has a small script to do that for you! Just run the command below.
-
-```console
-$ debops bootstrap -u root
-```
-
-This will create an admin user for your current user that matches your user on your computer. This removes the need to use the `root` user to connect to your server. You can just connect to it without specifying a user.
-
-```console
-$ ssh wordpress.example.com
-``` 
 
 ## Adding another user
 
@@ -87,5 +72,5 @@ users_host_list: [ '{{ users_wordpress }}' ]
 You don't need to create a new server to manage additional users. DebOps can update an existing server with the new users you defined in `users_host_list`. You just need to run the common DebOps playbook.
 
 ```console
-$ debops -u root
+$ debops
 ```
