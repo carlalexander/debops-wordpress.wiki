@@ -30,10 +30,10 @@ wordpress.example.com
 
 ## Run the common DebOps playbook
 
-Your first step is to install and configure all essential services of your server. This creates the foundation needed to install and configure WordPress. You just need to type this command to get started.
+Your first step is to install and configure all essential services of your server. This creates the foundation needed to install and configure WordPress. You first need to type this command to get started:
 
 ```console
-$ debops -u root
+$ debops bootstrap -u root
 ```
 
 You'll get the following warning almost right away.
@@ -47,23 +47,29 @@ RSA key fingerprint is 11:eb:57:f3:a5:c3:e0:77:47:c4:15:3a:3c:df:6c:d2.
 Are you sure you want to continue connecting (yes/no)?
 ```
 
-Type `yes` and Enter to continue. This step can take 5-10 minutes. So go grab a coffee or take stretch while the magic happen.
+Type `yes` and Enter to continue. This step is quick and only takes 1-2 minutes. Once it's done, you want to type this command:
+
+```console
+$ debops
+```
+
+This next step can take 5-10 minutes. So go grab a coffee or take stretch while the magic happen.
 
 ## Run the WordPress playbook
 
 Now, you still don't have a configured WordPress site. You still need to install and configure WordPress. This is done using this command.
 
 ```console
-$ debops wordpress -u root
+$ debops wordpress
 ```
 You don't need to wait for a prompt this time. You can just sit and relax. This step can take 5-10 minutes as well.
 
 ## Connecting to your server
 
-Once the second script is done, you'll have a server that's configured and functional. You can connect to it using SSH. By default, you have to specify the root account.
+Once the second script is done, you'll have a server that's configured and functional. You can connect to it using SSH like this:
 
 ```console
-$ ssh wordpress.example.com -l root
+$ ssh wordpress.example.com
 ```
 
 ## Your server is configured!
