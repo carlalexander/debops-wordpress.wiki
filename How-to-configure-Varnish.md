@@ -20,8 +20,8 @@ By default, DebOps only configures Varnish to work with the default WordPress in
 [Varnish HTTP purge](https://wordpress.org/plugins/varnish-http-purge/) is a plugin created by Dreamhost for its infrastructure. That means that there's no guarantee that it'll work with DebOps. The good news is that it pretty much works out of the box! The configuration below is only necessary if you want the "Purge Varnish" button to work.
 
 ```yml
-wordpress_add_ban_lurker_headers: True
-wordpress_varnish_purge_conditions:
+wordpress__varnish__add_ban_lurker_headers: True
+wordpress__varnish__purge_conditions:
   'req.http.X-Purge-Method ~ "(?i)regex"': |
     ban("obj.http.X-Url ~ " + req.url + " && obj.http.X-Host == " + req.http.host);
     return (synth(200, "Purged"));
@@ -32,7 +32,7 @@ wordpress_varnish_purge_conditions:
 As an eCommerce platform, [WooCommerce](https://wordpress.org/plugins/woocommerce/) requires that a lot of its pages stay uncached. This is because a lot of visitors won't log in, but will still need pages rendered by WordPress. The configuration below implements the recommendations from the WooCommerce documentation.
 
 ```yml
-wordpress_varnish_vcl_recv_conditions:
+wordpress__varnish__vcl_recv_conditions:
   'req.url ~ "^/(cart|my-account|checkout|addons)" || req.url ~ "\?add-to-cart="': 'return (pass);'
 ```
 
@@ -41,5 +41,5 @@ wordpress_varnish_vcl_recv_conditions:
 You don't need to create a new server to make changes to Varnish. DebOps can update an existing server with the configuration changes that you've made. You just need to run the WordPress DebOps playbook with the `depend::varnish`` tag.
 
 ```console
-$ debops wordpress -u root --tags depend::varnish
+$ debops wordpress --tags depend::varnish
 ```
