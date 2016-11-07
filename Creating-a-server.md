@@ -17,7 +17,7 @@ Not sure what these mean? Don't worry. The server setup guides will walk you thr
 
 ### Operating System
 
-You'll need a server with Ubuntu server (14.04 LTS version is preferred) installed. It's preferable to use a fresh installation if possible.
+You'll need a server with Ubuntu server (16.04 LTS version is required) installed. It's preferable to use a fresh installation if possible.
 
 While DebOps works with all Debian operating systems (that includes Ubuntu), "DebOps for WordPress" uses packages outside Debian repositories. Because of this, only Ubuntu server is supported at this time.
 
