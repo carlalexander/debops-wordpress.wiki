@@ -22,10 +22,17 @@ There's a workaround to use "DebOps for WordPress" with Windows. You're going to
 
 The easiest way to install Ansible and DebOps is with [pip](https://pip.pypa.io). It's a tool used to install Python packages on your computer. You can install it using one of the commands below. If you're not sure if it's installed, you can install it again. Nothing will happen.
 
-On MacOS X:
+On MacOS:
 
 ```bash
 $ sudo easy_install pip
+```
+
+On MacOS using [homebrew](http://brew.sh/):
+
+```bash
+brew install python
+
 ```
 
 On Debian and Ubuntu:
