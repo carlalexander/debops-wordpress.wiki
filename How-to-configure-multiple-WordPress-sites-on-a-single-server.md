@@ -3,7 +3,8 @@
  1. [A note about server security](#a-note-about-server-security)
  2. [Editing your hosts file](#editing-your-hosts-file)
  3. [Creating a new customization file](#creating-a-new-customization-file)
- 4. [Configuring your new WordPress site](#configuring-your-new-wordpress-site)
+ 4. [Copying secrets](#copying-secrets)
+ 5. [Configuring your new WordPress site](#configuring-your-new-wordpress-site)
 
 # How to configure multiple WordPress sites on a single server
 
@@ -50,7 +51,7 @@ The `vars.yml` customization file contains two options: `wordpress__database_nam
 
 `wordpress__user_name` is the name of the system user used by `wordpress_test.example.com`. You also want this option to have a different value than the one for `wordpress.example.com`. This is option is critical for maximizing the security of your server.
 
-## Copy secrets
+## Copying secrets
 
 DebOps keeps a copy of all your server passwords in the `secret` folder at the root of your project. Because DebOps already configured your database server, you need to copy the `root` password for the database. That way DebOps will be able to configure the database of your new server.
 
