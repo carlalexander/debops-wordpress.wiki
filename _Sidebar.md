@@ -14,10 +14,11 @@
 
 **Cookbook**
 
- * [[How to configure Varnish]]
- * [[How to customize your server]]
- * [[How to create a multisite network]]
+ * [[How to configure a server for a Bedrock project]]
  * [[How to configure multiple WordPress sites on a single server]]
+ * [[How to configure Varnish]]
+ * [[How to create a multisite network]]
+ * [[How to customize your server]]
  * [[How to manage additional users]]
  * [[How to manage WordPress plugins]]
  * [[How to secure your WordPress site]]
