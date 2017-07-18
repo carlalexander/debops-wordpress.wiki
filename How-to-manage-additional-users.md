@@ -20,12 +20,12 @@ Let's say you want to add another new user with the login `wordpress`. DebOps wi
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-users_wordpress:
+users__wordpress:
   - name: 'wordpress'
     groups: [ 'sshusers' ]
     sshkeys: [ 'ssh-rsa AAAAB3NzaClyc2EAAAADAQABAAABAQCnwQeRLX0+MvcGUzbigcSKu7EQ0vIkieK/MMpG4WeknaKIPNPCp0/2LdopcK01PdxbBSFDIM6Ju6F+5213554pAkjydKellypyjPLQeMalyNZBOY2ZjTGdz6vRzgumw13Q+NH9HcQKzlhlalICV0+,CVVNGxV/NADLOyEkWzhIFTx+7XfQYBhUMvpGHTEIRjbM9rEINOOpflIZTqOPwriMaoBwi83a83yuCC8IwugN6YQx0qqeYoohoMbpvSvyaul3LlyjURsfTZVkasgslibuYr80Wr8kx5UQWHuzg3Eti4fqQ0Mja2RxBuxQ/XblhIQEV1,9DWOYgiTT161V wordpress@example.com' ]
 
-users_host_list: [ '{{ users_wordpress }}' ]
+users__host_accounts: [ '{{ users_wordpress }}' ]
 ```
 
 This is the minimum amount of information needed to create your user.
@@ -41,12 +41,12 @@ To make a user an administrator, you just need to change the groups the user bel
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-users_wordpress:
+users__wordpress:
   - name: 'wordpress'
     groups: [ "admins", "staff", "adm" ]
     sshkeys: [ 'ssh-rsa AAAAB3NzaClyc2EAAAADAQABAAABAQCnwQeRLX0+MvcGUzbigcSKu7EQ0vIkieK/MMpG4WeknaKIPNPCp0/2LdopcK01PdxbBSFDIM6Ju6F+5213554pAkjydKellypyjPLQeMalyNZBOY2ZjTGdz6vRzgumw13Q+NH9HcQKzlhlalICV0+,CVVNGxV/NADLOyEkWzhIFTx+7XfQYBhUMvpGHTEIRjbM9rEINOOpflIZTqOPwriMaoBwi83a83yuCC8IwugN6YQx0qqeYoohoMbpvSvyaul3LlyjURsfTZVkasgslibuYr80Wr8kx5UQWHuzg3Eti4fqQ0Mja2RxBuxQ/XblhIQEV1,9DWOYgiTT161V wordpress@example.com' ]
 
-users_host_list: [ '{{ users_wordpress }}' ]
+users__host_accounts: [ '{{ users__wordpress }}' ]
 ```
 
 The only value that changed is `groups`. It's now configured with the default groups for an administrator accounts. That's the only change that you need to do!
@@ -58,11 +58,11 @@ The last thing you might want to do is remove an existing user. It's not enough 
 ```yml
 # inventory/host_vars/wordpress.example.com/vars.yml
 
-users_wordpress:
+users__wordpress:
   - name: 'wordpress'
     state: 'absent'
 
-users_host_list: [ '{{ users_wordpress }}' ]
+users__host_accounts: [ '{{ users__wordpress }}' ]
 ```
 
 `state: 'absent'` is what tells DebOps to remove the `wordpress` user. The rest of the details are gone, but that's not necessary. You can keep them if you wanted to reactivate the user in the future. You just need to remove the `state: 'absent'`.
