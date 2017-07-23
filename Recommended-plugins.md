@@ -1,12 +1,19 @@
 ### Contents
 
- 1. [Varnish HTTP Purge](#varnish-http-purge)
- 2. [Redis Object Cache](#redis-object-cache)
- 3. [TinyPNG](#tinypng)
+ 1. [ElasticPress](#elasticpress)
+ 2. [Varnish HTTP Purge](#varnish-http-purge)
+ 3. [Redis Object Cache](#redis-object-cache)
+ 4. [TinyPNG](#tinypng)
 
 # Recommended plugins
 
 Looking to push the performance of your server even further? Then you should take a look at the following plugins. They'll make your already-superpowered WordPress server superpowered-er!
+
+## ElasticPress
+
+To make use of the Elasticsearch server, you need the [ElasticPress](https://wordpress.org/plugins/elasticpress/) plugin. This plugin integrates `WP_Query` with elasticsearch. This will cause `WP_Query` to use elasticsearch instead of MySQL to make queries to the WordPress database. 
+
+Once the plugin installed, you need to go to the ElasticPress dashboard to tell it where to find the elasticsearch server. You should enter `http://127.0.0.1:9200` as the "Elasticsearch Host". Once that's done, you can click the sync button in the upper right to index your content.
 
 ## Varnish HTTP Purge
 
