@@ -42,7 +42,7 @@ On top of all that, you'll also have a working WordPress installation using:
 * Redis
 * WP-CLI
 * Varnish (optimized for WordPress)
-* Elastic Search
+* Elasticsearch
 
 Don't know what these words mean? That's ok! All you need to know is that it's everything you'd expect from a top tier host (minus the dashboard).
 
