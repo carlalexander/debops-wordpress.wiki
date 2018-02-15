@@ -63,7 +63,7 @@ The last step is to create a local copy of "DebOps for WordPress". This is where
 ```bash
 $ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
-$ git checkout tags/v0.4.1
+$ git checkout tags/v0.4.2
 ```
 
 You're now in the root of your project (in most cases `~/debops-wordpress/`).
