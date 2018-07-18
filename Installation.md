@@ -31,7 +31,7 @@ $ sudo easy_install pip
 On MacOS using [homebrew](http://brew.sh/):
 
 ```bash
-$ brew install python
+$ brew install python@2
 
 ```
 
