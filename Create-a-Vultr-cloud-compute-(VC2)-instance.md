@@ -1,7 +1,7 @@
 ### Contents
 
  1. [Creating an SSH key](#creating-an-ssh-key)
- 2. [Creating your droplet](#creating-your-droplet)
+ 2. [Creating a new server](#creating-a-new-server)
  3. [Setting up your domain](#setting-up-your-domain)
 
 # Create a Vultr cloud compute (VC2) instance
@@ -12,7 +12,7 @@ This is a step-by-step guide to help you create a Vultr cloud compute (VC2) inst
 
 Before you begin, make sure that you've added an [SSH key in Vultr](https://www.vultr.com/docs/how-do-i-generate-ssh-keys/). You only need to do this once.
 
-## Deploy a new server
+## Creating a new server
 
 To begin, you want to click on `Deploy a new server` (or the plus sign) in the Vultr control panel. You'll have to first pick the location where you want Vultr to create your server. Once that's done, you'll have to select your Linux distribution.
 
