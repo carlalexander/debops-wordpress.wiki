@@ -30,4 +30,5 @@
 **Appendix**
 
  * [[Create a Digital Ocean droplet]]
+ * [[Create a Linode]]
  * [[Create a Vultr cloud compute (VC2) instance]]
