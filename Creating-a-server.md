@@ -32,6 +32,7 @@ You can look at the [GitHub documentation](https://help.github.com/articles/gen
 The server creation process is a bit different for each cloud hosting provider. To make that process easier for you, you can refer to one of the detailed server creation pages below. Just pick the one for your chosen provider.
 
  * [[Create a Digital Ocean droplet]] [Digital Ocean]
+ * [[Create a Linode]] [Linode]
  * [[Create a Vultr cloud compute (VC2) instance]] [Vultr]
 
 ## Pointing your server to a domain
