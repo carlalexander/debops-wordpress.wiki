@@ -1,6 +1,6 @@
 ### Contents
 
- 1. [Creating a new server](#creating-a-new-server)
+ 1. [Creating a new Linode](#creating-a-new-linode)
  2. [About your root password](#about-your-root-password)
  3. [Setting up your domain](#setting-up-your-domain)
 
