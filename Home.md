@@ -38,7 +38,7 @@ On top of all that, you'll also have a working WordPress installation using:
 
 * Nginx
 * MariaDB (MySQL replacement)
-* PHP 7.0
+* PHP 7
 * Redis
 * WP-CLI
 * Varnish (optimized for WordPress)
