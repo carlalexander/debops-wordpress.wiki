@@ -31,7 +31,7 @@ $ sudo easy_install pip
 On MacOS using [homebrew](http://brew.sh/):
 
 ```bash
-$ brew install python@2
+$ brew install python@3
 
 ```
 
@@ -63,7 +63,7 @@ The last step is to create a local copy of "DebOps for WordPress". This is where
 ```bash
 $ git clone https://github.com/carlalexander/debops-wordpress.git
 $ cd debops-wordpress/
-$ git checkout tags/v0.5.1
+$ git checkout tags/v0.6.0
 ```
 
 You're now in the root of your project (in most cases `~/debops-wordpress/`).
