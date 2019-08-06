@@ -52,7 +52,7 @@ $ sudo yum install python-pip python-dev git
 Ansible is the server configuration tool that'll configure your server for you. Meanwhile, DebOps extends Ansible to add new functionality to it. You can install both of them and their prerequisites using the commands below. Once it's installed, you'll want to update DebOps as well.
 
 ```bash
-$ sudo pip install ansible debops passlib pycrypto future
+$ sudo pip3 install ansible debops passlib pycrypto future
 $ sudo debops-update
 ```
 
